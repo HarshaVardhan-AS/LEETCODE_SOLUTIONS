@@ -1,36 +1,32 @@
 class Solution {
     public boolean isValid(String s) {
-        Stack<Character> st = new Stack<>();
+        ArrayDeque<Character> st = new ArrayDeque<>();
         int n = s.length();
-        for(int i = 0; i<n; i++){
-            if(s.charAt(i) == '(' || s.charAt(i) == '{' || s.charAt(i) == '[')
-            st.push(s.charAt(i));
-            else if(s.charAt(i) == ')'){
+        int i;
+        boolean isval = true;
+        for(i = 0; i<n; i++){
+            char c = s.charAt(i);
+            if(c == '(' || c == '{' || c == '[')
+            st.push(c);
+            else{
                 if(st.isEmpty())
-                return false;
-                else if(st.peek()!= '(')
-                return false;
+                {
+                    return false;
+                }
+                if(c == ')' && st.peek() == '(')
                 st.pop();
-            }
-             else if(s.charAt(i) == '}'){
-                if(st.isEmpty())
-                return false;
-                else if(st.peek()!= '{')
-                return false;
+                else if(c == '}' && st.peek() == '{')
                 st.pop();
-            }
-             else if(s.charAt(i) == ']'){
-                if(st.isEmpty())
-                return false;
-                else if(st.peek()!= '[')
-                return false;
+                else if(c == ']' && st.peek() == '[')
                 st.pop();
+                else{
+                    isval = false;
+                    break;
+                }
             }
         }
         if(!st.isEmpty())
-        return false;
-        else
-        return true;
-        
+        isval = false;
+        return isval;
     }
 }
