@@ -494,4 +494,8 @@ A daily LeetCode solutions tracker.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0701-insert-into-a-binary-search-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
