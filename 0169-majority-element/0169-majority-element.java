@@ -3,20 +3,18 @@ class Solution {
         int n = nums.length;
         int i;
         int count = 1;
-        int element = nums[0];
+        int candidate = nums[0];
         for(i = 1; i<n; i++){
-            if(count == 0){
-                element = nums[i];
-                count = 1;
-            }
-            else if (nums[i] != element){
-                count--;
-            }
-            else if(nums[i] == element)
+            if(nums[i] == candidate)
             count++;
-            
+            else{
+                count--;
+                if(count == 0){
+                candidate = nums[i];
+                count++;
+                }
+            }
         }
-        return element;
-        
+        return candidate;
     }
 }
