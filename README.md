@@ -498,4 +498,8 @@ A daily LeetCode solutions tracker.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0020-valid-parentheses) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
