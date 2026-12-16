@@ -1,31 +1,19 @@
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-        int ptr1 = m-1;
-        int ptr2 = n-1;
-        int ptr3 = n+m-1;
-        while(ptr1>=0 && ptr2>=0 ){
-            if(nums1[ptr1]> nums2[ptr2]){
-                nums1[ptr3] = nums1[ptr1];
-                ptr1--;
-                ptr3--;
+        int i = m-1;
+        int j = n-1;
+        int k;
+        for(k = m+n-1; k>=0; k--){
+            if(i>=0 && j>=0 && nums1[i] >= nums2[j]){
+                nums1[k] = nums1[i];
+                i--;
             }
             else{
-                nums1[ptr3] = nums2[ptr2];
-                ptr2--;
-                ptr3--;
+            if(j>= 0){
+            nums1[k] = nums2[j];
+            j--;
+            }
             }
         }
-        while(ptr1 >=0){
-            nums1[ptr3] = nums1[ptr1];
-            ptr3--;
-            ptr1--;
-
-        }
-        while(ptr2 >=0){
-            nums1[ptr3] = nums2[ptr2];
-            ptr3--;
-            ptr2--;
-        }
-        
     }
 }
