@@ -51,6 +51,7 @@ A daily LeetCode solutions tracker.
 | [0240-search-a-2d-matrix-ii](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0283-move-zeroes) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0347-top-k-frequent-elements](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
@@ -258,6 +259,7 @@ A daily LeetCode solutions tracker.
 | [0124-binary-tree-maximum-path-sum](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0152-maximum-product-subarray) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0509-fibonacci-number) |
 ## Simulation
@@ -279,6 +281,7 @@ A daily LeetCode solutions tracker.
 | [0074-search-a-2d-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0240-search-a-2d-matrix-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -394,6 +397,7 @@ A daily LeetCode solutions tracker.
 ## Memoization
 |  |
 | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0509-fibonacci-number](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0509-fibonacci-number) |
 ## Depth-First Search
 |  |
@@ -410,6 +414,7 @@ A daily LeetCode solutions tracker.
 | [0145-binary-tree-postorder-traversal](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0543-diameter-of-binary-tree](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0543-diameter-of-binary-tree) |
 ## Sliding Window
 |  |
@@ -496,6 +501,7 @@ A daily LeetCode solutions tracker.
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0199-binary-tree-right-side-view) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -520,4 +526,16 @@ A daily LeetCode solutions tracker.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0075-sort-colors) |
+## Graph Theory
+|  |
+| ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Topological Sort
+|  |
+| ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
 <!---LeetCode Topics End-->
