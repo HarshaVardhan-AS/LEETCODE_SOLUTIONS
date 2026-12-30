@@ -538,4 +538,8 @@ A daily LeetCode solutions tracker.
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/HarshaVardhan-AS/LEETCODE_SOLUTIONS/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
